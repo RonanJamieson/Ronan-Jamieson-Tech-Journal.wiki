@@ -86,7 +86,16 @@
 ### Network Adapter: Both wired and wireless network adapters are available. In a desktop computer, network adapters are called the NIC (Network Interface Card), which is inserted into a PCI slot on the computer's motherboard
 ### PC card: An adapter that connects to a notebook computer and provides an RJ-45 jack for connecting to wired networks 
 ### Router: A networking device that is used to connect two or more networks, such as your LAN to the internet, using a single connection to your ISP (Internet Service Provider). Modern home networking routers also may contain a switch and a broadband modem
-### Access Point: Is used to interconnect wireless devices 
+### Access Point: Is used to interconnect wireless devices and provide a connection to the wired LAN. Data transfer speeds for access points are dictated by the choice of wireless technology for the clients, but the device will support Wireless-N
+## Steps to secure the home network:
+### 1. Change default factory passwords
+### 2. Change default service set identifier
+### 3. Turn encryption on
+### 4. Turn off the SSID broadcast
+### 5. Enable MAC address filtering
+### 6. Allow Network Address Translation (NAT)
+### 7. Enable firewall protection
+
 
 
 
