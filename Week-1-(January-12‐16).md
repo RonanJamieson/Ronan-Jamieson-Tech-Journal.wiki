@@ -65,8 +65,26 @@
 
 # Home Networking:
 ## Wired vs. Wireless Networks:
-### A wired network uses a system of cables and connectors to establish the network connections
+### A wired network uses a system of cables and connectors to establish the network connections.
+### Pros of Wired Networks:
+#### Faster (than wireless) data transfer speeds within the LAN
+#### Relatively inexpensive to set up in terms of material cost
+#### The network is not susceptible to any kind of outside interference
+### Cons of Wired Networks:
+#### The cable connections behind the network typically require specialized tools
+#### The physical cable installation is often labor-intensive 
 ### A wireless network uses radio signals to establish network connections. Examples are Wi-Fi and IEEE 802.11x
+### Pros of wireless networks:
+#### User mobility is improved due to the lack of wired connections
+#### Installation of wireless networks is simple with the lack of cables
+### Cons of wireless networks:
+#### There are security concerns and issues, as wireless networks are susceptible to outside interference
+#### Data transfer speeds within the LAN are often slower than wired networks
+## Components of a network:
+### Hub: Used to interconnect networking devices, with the drawback that it broadcasts the data it receives to all devices that are connected to its ports, and has been replaced by the network switch when it comes to most modern networks. 
+### Switch: A device that can establish direct connections from the sender to the destination without having data traffic pass through to other connected networking devices, making it the best choice for interconnecting network devices.
+###
+ 
 
 
 
