@@ -8,7 +8,7 @@
 # **The Open System Interconnect (OSI) Model:**
 ## The OSI reference model was developed in 1984 to enable different types of networks to be linked together.
 ## The model contains 7 layers that together provide a framework for networking that ensures compatibility in both the network hardware and software.
-## A network administrator uses the OSI model to troubleshoot network problems by verifyingthe functionality of each layer, which often involves said administator to isolate which layer the network problem occurs on.
+## A network administrator uses the OSI model to troubleshoot network problems by verifyingthe functionality of each layer, which often involves the administrator isolating which layer the network problem occurs on.
 ## **The 7 Layers are as follows:**
 ### 1. Physical: Addresses the physical hardware by providing the electrical and mechanical connections to the network. Examples of technologies present in this layer are NICs, fiber optic cable, hubs, bits, and repeaterscoopers
 ### 2. Data Link: This layer is a type of network and handles error recovery and flow control (synchronization). Often referred to as the media access control layer, this layer is where MAC addressing is defined, as well as the Ethernet 802.3 standard. Additionally, this layer addresses the size of packets and frames.
@@ -82,9 +82,11 @@
 #### Data transfer speeds within the LAN are often slower than wired networks
 ## Components of a network:
 ### Hub: Used to interconnect networking devices, with the drawback that it broadcasts the data it receives to all devices that are connected to its ports, and has been replaced by the network switch when it comes to most modern networks. 
-### Switch: A device that can establish direct connections from the sender to the destination without having data traffic pass through to other connected networking devices, making it the best choice for interconnecting network devices.
-###
- 
+### Switch: A device that can establish direct connections from the sender to the destination without having data traffic pass through other connected networking devices, making it the best choice for interconnecting network devices.
+### Network Adapter: Both wired and wireless network adapters are available. In a desktop computer, network adapters are called the NIC (Network Interface Card), which is inserted into a PCI slot on the computer's motherboard
+### PC card: An adapter that connects to a notebook computer and provides an RJ-45 jack for connecting to wired networks 
+### Router: A networking device that is used to connect two or more networks, such as your LAN to the internet, using a single connection to your ISP (Internet Service Provider). Modern home networking routers also may contain a switch and a broadband modem
+### Access Point: Is used to interconnect wireless devices 
 
 
 
