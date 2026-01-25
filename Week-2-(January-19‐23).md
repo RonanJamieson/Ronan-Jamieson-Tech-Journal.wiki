@@ -27,10 +27,10 @@
 ### Bus Topology:
 * Common in original Ethernet networks that used coaxial cable, which strings one device to the next 
 * Pros:
-* Simple
-* Uses less cabling
+1. Simple
+2. Uses less cabling
 * Cons:
-* A break in a cable caused the whole network to go down
+1. A break in a cable caused the whole network to go down
 
 
 
