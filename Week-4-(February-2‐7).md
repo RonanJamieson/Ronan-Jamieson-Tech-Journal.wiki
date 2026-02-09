@@ -8,12 +8,17 @@
 * Layer 3
 * Assigned by Network Admin
 * It is the "Street address and Zipcode" that uniquely identifies a host on the network 
+* Made up of 32 bits, which is typically displayed as 4 8-bit numbers with dots between them, each of which is called an **octet**
+* IP addresses are made up of two parts: the **Network ID**, which identifies the network a device belongs to (zip code) and can be anywhere from 8 to 30 bits, and the **Host ID**, which identifies the device itself, and its length is whatever is left over from the Network ID
+
+## **Subnet Mask:** 
+* defines how many bits are in the **Network ID** and appears in slash notations, which appears at the end of an IP Address
+* Uses 1 and 0 bits to indicate that the corresponding bit of the IP address is either the network (1) or the host (0) portion
+* Example: 
+<img width="473" height="86" alt="Screenshot 2026-02-09 at 6 51 40 PM" src="https://github.com/user-attachments/assets/10f86b6b-80a7-4ec2-9aa2-ff5fcd642eca" />
 
 # Subnetting Video Notes:
-An IP address is made up of two parts:
 
-* A series of bits that identify the network that the device belongs to (Network ID)
-* A series of bits that identify the device itself (Host ID)
 
 Subnet Masks:
 * To create a subnet mask, you need to "borrow" bits from the Host ID. These borrowed bits are considered the subnet mask, and the number of bits borrowed determines the number of subnets you can create. 
