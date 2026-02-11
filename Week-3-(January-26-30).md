@@ -5,4 +5,4 @@
 * Only needed data will be forwarded to the adjacent network segment through the **bridge** making it possible to isolate/segment network data traffic. 
 * **Bridges** are legacy networking devices but still monitor all data traffic in each of the LAN segments connected to its ports
 * A **port** is an input/output connection on a networking device  
-* Bridges use MAC addresses to build **bridging tables** of MAC addresses and **port **location for hosts connect to the **bridge** **ports**
+* Bridges use MAC addresses to build **bridging tables** of MAC addresses and **port** location for hosts connect to the **bridge** **ports**
