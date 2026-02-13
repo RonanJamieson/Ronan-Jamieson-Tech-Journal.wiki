@@ -52,3 +52,8 @@
 * **Adaptive Cut-Through:** A combination of **store-and-forward** and **cut-through** with **cut-through** being used until an ** error theshold** has been exceeded with the **switch** then changing to **store-and-forward**. 
 * **Error Threshold:** The point where the number of errors in the data packets has reached a threshold and the switch changes from **cut-through** to **store-and-forward**
 * **Switch latency:** The length of time a data packet takes from the time it enters the switch until it exits. 
+
+## Multilayer Switches:
+* **Mutlayer Switches** are new switches that offer further improvements to the performance of computer networks operating at layer 2, but with functions at the higher layers
+* An example is a **Layer 3 switch**, which still works at layer 2 while also working on the network layer (Layer 3) and uses IP addressing for making decisions to route data packets. 
+* 
