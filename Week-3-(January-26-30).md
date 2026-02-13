@@ -1,18 +1,54 @@
 # Interconnecting The LANS: 
 ## The Network Bridge:
-* A **bridge** can be used in computer networks to interconnect two LANs together and sperate network **segments**. It is a Layer 2 device meaning it uses MAC address information to determine the forwarding of data packets. 
+* A **bridge** can be used in computer networks to interconnect two LANs and separate network **segments**. It is a Layer 2 device, meaning it uses MAC address information to determine the forwarding of data packets. 
 * A **segment** is a section of a network separated by bridges, switches, and routers. 
-* Only needed data will be forwarded to the adjacent network segment through the **bridge** making it possible to isolate/segment network data traffic. 
-* **Bridges** are legacy networking devices but still monitor all data traffic in each of the LAN segments connected to its ports
+* Only the needed data will be forwarded to the adjacent network segment through the **bridge**, making it possible to isolate/segment network data traffic. 
+* **Bridges** are legacy networking devices, but still monitor all data traffic in each of the LAN segments connected to their ports
 * A **port** is an input/output connection on a networking device  
-* Bridges use MAC addresses to build **bridging tables** of MAC addresses and **port** location for hosts connect to the **bridge** **ports** by storing the source MAC address as soon as a host talks (transmits a data packet). These MAC addresses are only kept stored if periodic data traffic activity continues from that host on the port with an expiration timer starting once a MAC address is entered into a **bridge table**
-* Bridges monitor the data on its ports to check for **associations** between the destination MAC address of Ethernet frames to any hosts connected to its ports, if an ** association** is found then the data is forwarded to that port. This capacity is in place to isolate data traffic in each segment
+* Bridges use MAC addresses to build **bridging tables** of MAC addresses, and **port** location for hosts connect to the **bridge** **ports** by storing the source MAC address as soon as a host talks (transmits a data packet). These MAC addresses are only kept stored if periodic data traffic activity continues from that host on the port, with an expiration timer starting once a MAC address is entered into a **bridge table**
+* Bridges monitor the data on their ports to check for **associations** between the destination MAC address of Ethernet frames and any hosts connected to their ports. If an ** association** is found, then the data is forwarded to that port. This capacity is in place to isolate data traffic in each segment
 * An **association** indicates that the destination address is for a networking device connected to one of the ports on the bridge
-* A **Broadcast** is a transmission of data to all connected devices. This creates a potential problem because the computers require time to process each request and an excessive amount of broadcast being forwarded to a bridge can lead to a **broadcast storm** which can degrade network performance leading to a **network slowdowm**
+* A **Broadcast** is a transmission of data to all connected devices. This creates a potential problem because the computers require time to process each request, and an excessive amount of broadcast being forwarded to a bridge can lead to a **broadcast storm**, which can degrade network performance, leading to a **network slowdown**
 * A **Broadcast Storm** is an excessive amount of broadcasts
 * A **Network Slowdown** refers to degraded network performance
-* A **ARP Cache or ARP Table** is temporary storage on networking devices of MAC addresses recently contacted so a computer doesn't have to resend a ARP request for a MAC address. 
-* **ARP Caches** can be viewed on both windows and MAC OS by typing arp -a into the command terminal
+* A **ARP Cache or ARP Table** is temporary storage on networking devices of MAC addresses recently contacted, so a computer doesn't have to resend an ARP request for a MAC address. 
+* **ARP Caches** can be viewed on both Windows and MAC OS by typing arp -a into the command terminal
 * A **Transparent Bridge** interconnects two LANs running the same type of protocol
-* A **Tranlation Bridge** is used to interconnect two LANs that are operating two differnt networking protocols. This type of bridge standardizes the MAC addressing information so the same address information can be used regardless of the protocol in place
-* A modern application of **bridges** is interconnecting LANs using wireless technology with **wireless bridges** to interconnect LANs when the cost of physically connecting them is prohibitive. Otherwise new network technologies are used as they provide similar abilities to the **bridge** while being more powerful. 
+* A **Translation Bridge** is used to interconnect two LANs that are operating two different networking protocols. This type of bridge standardizes the MAC addressing information, so the same address information can be used regardless of the protocol in place
+* A modern application of **bridges** is interconnecting LANs using wireless technology with **wireless bridges** to interconnect LANs when the cost of physically connecting them is prohibitive. Otherwise, new network technologies are used as they provide similar abilities to the **bridge** while being more powerful. 
+
+## The Network Switch
+* **Network switches** provide a method for isolating collision domains for interconnected LANs, with most new networks using a **layer 2 switch**, which uses MAC addresses, rather than a hub. 
+* **Bridges** provide a method for isolating the collision domains for interconnected LANs, but lack the capacity to provide a direct data connection for the hosts. 
+* **Hubs** provide a technology for sharing access to the network with all computers connected to its ports in the LAN, but lack the capability to isolate the data traffic and provide a direct data connection from the source to the destination computer. With larger LANs, there is too much data traffic to be shared by the entire network.
+* These shortcomings inspired the development of the **layer 2 switch**, which addresses the issues of providing direct data connections, minimizing data collisions, and maximizing the use of a LAN's bandwidth. 
+* Being a layer 2 device, **network switches** use either the MAC or Ethernet address for deciding where to forward data packets. 
+* **network switches** monitor data traffic on their ports and collect MAC address information in the same way as a bridge by building a table of MAC addresses for the devices connected to their ports.
+* Each **switch** connection provides a link with minimal collisions and therefore maximum use of the LAN's bandwidth, which is possible because only the two computers that established the link will communicate over the channel. 
+* **Multicast:** Messages are sent to a specific group of hosts on the network
+
+## Ping Command Review:
+* The *ping* command is used for verifying that a network connection exists between two computers using the format: ping [ip address in 4 octets], that using the ICMP (Internet Connection Message Protocol). 
+* Once a link is established between the two computers, a series of echo requests and echo replies are issued by the networking devices to test how long it takes for the data to pass through the link.
+* While the **ping** command is issued to an IP address, the actual delivery of this command to the designated computer requires a MAC address to be identified. If the MAC address does not exist in the issuing computer's **ARP cache**, then an **ARP request** must be broadcast to all connected computers on the LAN, with the computer holding said IP address, then replies with its MAC address, and a direct line of communication is then established.
+
+## Managed Switches:
+* **Managed Switches** are password-protected **network switches** that allow the network administrator to monitor, configure, and manage certain network features, such as which computers are allowed to access the LAN via the switch
+* **Dynamic Assignment:** MAC addresses are assigned to a port when a host is connected. 
+* **Static Addressing:** The MAC address has been manually assigned to a switch port
+* **Secure Address:** The switch port will automatically disable itself if a device with a different MAC address connects to the port 
+* **Aging Time:** The length of time a MAC address remains assigned to a port
+* **Isolating the Collision Domains:** is a term for breaking the network into segments, where a segment is a portion of the network where the data traffic from one part of the network is isolated from the other networking devices. 
+* By **isolating the collision domains** **network switches** have increased data transfer speeds and throughput due to the LAN bandwidth not being shared and chances of data collision being minimized. This reduced latency means that data packets arrive at their destination more quickly
+* **switches** learn MAC addresses of connected networking by extracting them from the headers of transmitted Ethernet data packets. The extracted MAC address is then mapped to the port where the data packet came in, with this information being stored in a **Content Addressable Memory (CAM)**
+* **Content Addressable Memory (CAM):** A table of MAC addresses and port mapping used by the **switch** to identify connected networking devices, with the information remaining as long as the device connected to the switch port is active. 
+* If a destination MAC address is not stored in CAM, the packet is transmitted out all switch ports except the port where the packet was received, this is called **flooding**
+* While **switches** minimize collision domiain they do not reduce the  **broadcast domain** where any network broadcast sent over the network will be seen by all networking devices in this domain. 
+* There are two modes used in a **switch** to forward frames:
+* **Store-and-Forward:** The entire frame of data is received before any decisions are made regarding forwarding the data packet to its destination. This causes **switch latency** because both the destination and source MAC addresses must be extracted from the packet, and the entire packet must be received before it's sent to its destination. One advantage of this mode is that data packets are checked for errors by the switch before being sent to their destination. One disadvantage is that longer data packets will have greater **switch latency** 
+* **Cut-Through:** The data packet is forwarded to the destination as soon as the destination MAC address has been read, minimizing **switch latency**; however, there is no error detection provided by the switch. There are two forms of **cut-through** switching
+* **Fast Forward:** This mode offers the minimum switch latency, with data being sent as soon as the destination MAC address is extracted
+* **Fragment-Free:** In this mode, fragment collisions are filtered out by the switch, which occur within the first 64 bytes of the data traffic. 
+* **Adaptive Cut-Through:** A combination of **store-and-forward** and **cut-through** with **cut-through** being used until an ** error theshold** has been exceeded with the **switch** then changing to **store-and-forward**. 
+* **Error Threshold:** The point where the number of errors in the data packets has reached a threshold and the switch changes from **cut-through** to **store-and-forward**
+* **Switch latency:** The length of time a data packet takes from the time it enters the switch until it exits. 
