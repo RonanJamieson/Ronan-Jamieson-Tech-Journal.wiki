@@ -56,4 +56,13 @@
 ## Multilayer Switches:
 * **Mutlayer Switches** are new switches that offer further improvements to the performance of computer networks operating at layer 2, but with functions at the higher layers
 * An example is a **Layer 3 switch**, which still works at layer 2 while also working on the network layer (Layer 3) and uses IP addressing for making decisions to route data packets. 
-* 
+* The primary difference between **Multilayer switches** and regular ones is how they handle packet switching, with basic routers using a programmed microprocessor and **multilayer switches** using application-specific integrated circuits (ASICs), offering a significant reduction in processing time.
+* The processing time of layer switches can be so fast that it has **wire speed routing**, which is where data packets are processed as quickly as they arrive 
+
+## The Router: 
+* **The Router** is a layer 3 device that uses the **network address** (layer 3 address) and is the most powerful networking device used today to interconnect LANs.
+* Layer 3, or the network layer, is responsible for handling the **network address**, which is also called a **logical address**, rather than being a physical address like a MAC address, where the MAC address is embedded into the network interface card
+* **Logical Address:** Describes the IP address location of the network and the address location of the host in the network
+* **Routers** are configured to know how to route data packets entering or exiting the LAN, which is different from **bridges** and **layer 2 switches** that use Ethernet packets to make decisions regarding forwarding data packets to hosts physically connected to their ports.
+* **Routers** can be used to interconnect networks that use the same protocol or even different layer 2 technologies, such as Ethernet and token ring, making it possible to interconnect LANs all across the country and work with many different networking protocols
+*  
