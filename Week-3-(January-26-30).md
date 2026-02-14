@@ -69,7 +69,7 @@
 * Router Interface:** The physical connection where the **router** connects to the network, the **rounter** ports
 * **Media Converter:** Used to adapt a layer 1 (physical layer) technology to another layer 1 technology
 
-** Interconnecting LANs with the **router**:
+## Interconnecting LANs with the **router**:
 * **Enterprise Network:** Term used to describe the network used by a large company
 * By using the **network/logical address**, **routers** are able to send information to a destination without knowing the MAC address of the computer.
 * The **router** interface provides a way to access the router for configuration either locally or remotely, and is provided for making serial connections to the router and other devices that require a serial communications link. 
