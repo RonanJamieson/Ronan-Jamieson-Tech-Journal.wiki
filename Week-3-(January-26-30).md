@@ -6,7 +6,7 @@
 * **Bridges** are legacy networking devices, but still monitor all data traffic in each of the LAN segments connected to their ports
 * A **port** is an input/output connection on a networking device  
 * Bridges use MAC addresses to build **bridging tables** of MAC addresses, and **port** location for hosts connect to the **bridge** **ports** by storing the source MAC address as soon as a host talks (transmits a data packet). These MAC addresses are only kept stored if periodic data traffic activity continues from that host on the port, with an expiration timer starting once a MAC address is entered into a **bridge table**
-* Bridges monitor the data on their ports to check for **associations** between the destination MAC address of Ethernet frames and any hosts connected to their ports. If an ** association** is found, then the data is forwarded to that port. This capacity is in place to isolate data traffic in each segment
+* Bridges monitor the data on their ports to check for **associations** between the destination MAC address of Ethernet frames and any hosts connected to their ports. If an **association** is found, then the data is forwarded to that port. This capacity is in place to isolate data traffic in each segment
 * An **association** indicates that the destination address is for a networking device connected to one of the ports on the bridge
 * A **Broadcast** is a transmission of data to all connected devices. This creates a potential problem because the computers require time to process each request, and an excessive amount of broadcast being forwarded to a bridge can lead to a **broadcast storm**, which can degrade network performance, leading to a **network slowdown**
 * A **Broadcast Storm** is an excessive amount of broadcasts
@@ -49,7 +49,7 @@
 * **Cut-Through:** The data packet is forwarded to the destination as soon as the destination MAC address has been read, minimizing **switch latency**; however, there is no error detection provided by the switch. There are two forms of **cut-through** switching
 * **Fast Forward:** This mode offers the minimum switch latency, with data being sent as soon as the destination MAC address is extracted
 * **Fragment-Free:** In this mode, fragment collisions are filtered out by the switch, which occur within the first 64 bytes of the data traffic. 
-* **Adaptive Cut-Through:** A combination of **store-and-forward** and **cut-through** with **cut-through** being used until an ** error theshold** has been exceeded with the **switch** then changing to **store-and-forward**. 
+* **Adaptive Cut-Through:** A combination of **store-and-forward** and **cut-through** with **cut-through** being used until an **error theshold** has been exceeded with the **switch** then changing to **store-and-forward**. 
 * **Error Threshold:** The point where the number of errors in the data packets has reached a threshold and the switch changes from **cut-through** to **store-and-forward**
 * **Switch latency:** The length of time a data packet takes from the time it enters the switch until it exits. 
 
