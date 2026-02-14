@@ -76,3 +76,15 @@
 * **Routing Table:** Keeps track of the routes to use for forwarding data to its destination
 * **Gateway:** The term used to describe the networking device that enables hosts in a LAN to connect to networks (and hosts) outside the LAN
 
+## Address Resolution Protocol (ARP):
+* When computer A wants to communicate with computer C without knowing its MAC address, it will send an ARP request looking for the physical address of the IP address of computer C, and will receive a reply containing said physical address. This is an ARP broadcast.
+* ARP Caches are used to store the MAC addresses of recently resolved IP addresses, as it would be inefficient to send an ARP broadcast every time.
+
+## ARP and Default Gateway:
+* When a system tries to connect to a system on a different network, the system sends an ARP request to the default gateway:
+1. The Layer 2 Header (source and destination MAC) is always addressed for direct NIC-to-NIC communication, so even if the packet is intended for google the destination MAC will always be the next NIC
+2. As a packet crosses networks, the layer 3 header (IP) stays the same, but the layer 2 header (MAC) is rewritten as it crosses each router
+
+## ARP and "Broadcast Domains"
+* If systems need to ARP broadcast to talk to a new system on the same network, how large can those networks be?
+* On modern networks, ARP and other broadcasts will cause problems with more than a few thousand hosts, so we create different networks
