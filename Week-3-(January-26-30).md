@@ -65,4 +65,14 @@
 * **Logical Address:** Describes the IP address location of the network and the address location of the host in the network
 * **Routers** are configured to know how to route data packets entering or exiting the LAN, which is different from **bridges** and **layer 2 switches** that use Ethernet packets to make decisions regarding forwarding data packets to hosts physically connected to their ports.
 * **Routers** can be used to interconnect networks that use the same protocol or even different layer 2 technologies, such as Ethernet and token ring, making it possible to interconnect LANs all across the country and work with many different networking protocols
-*  
+* **Routers** have, by definition, a minimum of 3 ports, which are bidirectional, meaning that data can enter and exit the same router port. 
+* Router Interface:** The physical connection where the **router** connects to the network, the **rounter** ports
+* **Media Converter:** Used to adapt a layer 1 (physical layer) technology to another layer 1 technology
+
+** Interconnecting LANs with the **router**:
+* **Enterprise Network:** Term used to describe the network used by a large company
+* By using the **network/logical address**, **routers** are able to send information to a destination without knowing the MAC address of the computer.
+* The **router** interface provides a way to access the router for configuration either locally or remotely, and is provided for making serial connections to the router and other devices that require a serial communications link. 
+* **Routing Table:** Keeps track of the routes to use for forwarding data to its destination
+* **Gateway:** The term used to describe the networking device that enables hosts in a LAN to connect to networks (and hosts) outside the LAN
+
