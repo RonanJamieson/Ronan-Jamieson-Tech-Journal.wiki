@@ -1,0 +1,2 @@
+In this lab, we used a pre-made network on Packet Tracer that was missing static routing for its respective routers. To complete the lab, I had to create static routes using the "ip route" command after using "enable" and "config terminal" to enter the config mode on the router in the CLI tab. Static routes are written as ip for target subnet, subnet mask, and then the address of the serial port of the router said subnet is on. 
+* This is an example: R3(config)#ip route 192.168.30.0 255.255.255.0 10.10.10.1 
