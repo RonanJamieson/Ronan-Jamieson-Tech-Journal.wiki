@@ -1,0 +1,3 @@
+Static routing between two edge routers is pretty simple because the router subnet just includes the two routers, making the "ip route" configuration commands quite simple, as the via (last) address is going to be the address of the other router for all static routing for networks on the other router. As for the network address, you take that from the other routers' Ethernet port addresses based on the networks they are assigned to for each given network.
+
+All the troubleshooting I ran into was really simple stuff, such as not turning on the ports and typing in the network address instead of the default gateway. 
