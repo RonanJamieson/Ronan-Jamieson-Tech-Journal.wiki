@@ -1,0 +1,2 @@
+In this lab, I created a small network using 4 PCs and a switch, and observed how ARP and MAC address tables were filled on network devices as I configured and built the network. 
+The two commands that stuck out during this lab were "arp -a", which I used when checking the ARP tables on the PCs, and "show mac-address-table", which was used to see how the switch filled out the MAC addresses of the connected PCs.
