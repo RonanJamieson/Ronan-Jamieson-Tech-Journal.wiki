@@ -1,0 +1,2 @@
+- In this lab, I used the simulation mode to see HTTP packets sent between the Foster laptop and the Skiff Server that were created after I entered the IP address of the Skiff Server into the Foster laptop's web browser and clicked capture/forward repeatedly. 
+- To save configurations on a router, go to the config tab, then settings, then click "Save NVRAM."
