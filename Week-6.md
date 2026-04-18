@@ -8,6 +8,9 @@
 * East Campus needs 500 IPs;/23 offers 510 usable IPs with the mask 255.255.254.0, which will be the subnet for the wireless network
 * An example of how their subnetting assignments could look is below.
 
+<img width="547" height="327" alt="Screenshot 2026-04-18 at 3 14 40 PM" src="https://github.com/user-attachments/assets/af5d0760-7e05-4d15-a517-0d7170c21908" />
+
 * It's important to make sure the networks don't overlap, depending on the VLSM Table's new subnet increment column, as seen below
-![alt](url)
- 
+
+ <img width="562" height="335" alt="Screenshot 2026-04-18 at 2 31 47 PM" src="https://github.com/user-attachments/assets/c4c334bd-86ae-4cc6-8c21-d5d9c0856984" />
+
