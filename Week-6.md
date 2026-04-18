@@ -9,5 +9,5 @@
 * An example of how their subnetting assignments could look is below.
 
 * It's important to make sure the networks don't overlap, depending on the VLSM Table's new subnet increment column, as seen below
-[adas](file:///Users/ronanjamieson/Desktop/Screenshot%202026-04-18%20at%202.31.47%E2%80%AFPM.png)
+![alt](url)
  
