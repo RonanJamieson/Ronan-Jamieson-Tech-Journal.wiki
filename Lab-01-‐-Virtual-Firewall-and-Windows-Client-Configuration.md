@@ -44,7 +44,78 @@
 * Leave the VM on and move on to the Windows Client
 
 # Windows Client - wks01
+* Go to the hardware tab in Proxmox
+* Edit the bridge to be your LAN segment
+<img width="608" height="384" alt="image" src="https://github.com/user-attachments/assets/f87a73ec-40ba-4ddf-9977-7fc7f62b2072" />
+* Power on the VM
+* Select language
+* Set a password for the Admin account: (IH@teTh1s!)
+* Unlock the device (use the little arrow and then 3 squares for ctrl + alt + del) 
+<img width="223" height="302" alt="image" src="https://github.com/user-attachments/assets/fc3aef65-0d59-41ec-ab63-36f433ce66e8" />
+* Ignore Server Manager
+
+## Setting the hostname/computer name:
+* Open File Explorer and right-click on "This PC"
+* Click Properties 
+* Rename the PC
+* Type: wks01-yourfirstname (Put your actual first name dummy)
+* Restart the PC
+* Ignore server manager seriously 
+
+## Adding a new Local Admin account on the host with your new hostname
+* Type "lusrmgr.msc" in the search bar 
+* Go to Users and right-click the empty space under the current user list in the middle column
+* Create a New User
+* Enter username: firstname.lastname-loc (Don't forget to actually put your name)
+* Enter full name: same as username
+* Enter description: New Local Admin Acct
+* Set a password for the New Local Admin Account (IH@teTh1s!)
+* Turn off "User must change password at next logon"
+* Turn on "Password never expires"
+* Create the new user and close the New User window
+## There are two ways to add this user to the Administrators group:
+### Method 1:
+* Go to the "Groups" tab in the left column
+* Double-click Administrators or right-click --> Properties
+* Click "Add" and type in the object name as the username of your new local admin account
+* Click "Check Names" and then press ok, then ok again
+* Log out and log back in
+### Method 2:
+* Double-click or right-click --> Properties on your new local admin account
+* Go to the "Member Of" tab
+* Click "Add"
+* Type in "Administrators" and click "Check Names"
+* Press Ok then Ok 
+* Log out and log back in
+
+## Check wks01 configurations:
+* Open Command Prompt or whatever
+* Run: "whoami" and "hostname"
+* Output should look like this:
+<img width="313" height="174" alt="image" src="https://github.com/user-attachments/assets/89bf0886-00e2-4506-a892-056383bf1dc9" />
+* Open "ncpa.cpl" or Settings --> network and internet --> change adapter options
+* Right-click on the network adapter (Ethernet) --> Properties
+* Double-click on "Internet Protocol Version 4 (TCP/IPv4)
+* Click "Use the following IP address"
+* Enter the appropriate IP address (10.0.5.100) (maybe should be your specific ip)
+* Enter the appropriate Subnet mask (255.255.255.0)
+* Enter the appropriate Default gateway (10.0.5.2)
+* Enter the appropriate DNS Server (10.0.5.2)
+* The screen should look like this:
+<img width="637" height="485" alt="image" src="https://github.com/user-attachments/assets/bff020a6-25bc-435d-aecd-044c1a93d9f5" />
 *
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
