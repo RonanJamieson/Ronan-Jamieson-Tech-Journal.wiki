@@ -3,7 +3,9 @@
 * Edit the first network device, setting its bridge to the appropriate WAN (Ex: SYS-255-02 WAN) and changing the model to Intel E1000e
 * Edit the second network device, setting its bridge to the appropriate LAN (Ex: SYS-255-02-LAN-ronan.jamieson) and changing the model to Intel E1000e
 * The following screenshot shows the changes I made to the first network bridge
+
 <img width="766" height="618" alt="Screenshot 2026-09-04 171609" src="https://github.com/user-attachments/assets/9ae4edc7-9c68-4f54-b78b-02fb46a71439" />
+
 * Record MAC addresses of the network devices for later
 
 #Step 2: Assign interfaces
@@ -12,9 +14,13 @@
 * Enter the correct WAN interface (Ex: em0)
 * Enter the correct LAN interface (Ex: em1)
 * The screen should look like this:
+
 <img width="892" height="490" alt="image" src="https://github.com/user-attachments/assets/394ee07e-ceaf-4b4a-85d8-8e8b1a0f87ba" />
+
 * The screen should now look like this:
+
 <img width="883" height="494" alt="image" src="https://github.com/user-attachments/assets/74d553b2-1789-466c-aae9-1536b63b40a7" />
+
 * Press 1 
 * Confirm the interfaces have the correct MAC addresses from earlier
 * Re-fill the information from above and get back to the options screen
@@ -39,19 +45,25 @@
 * Say no to IPv6 unless you are using it
 * DO NOT enable DHCP server on LAN
 * DO NOT revert to HTTP as the webConfigurator protocol
-* Your options screen should then look like this
+* Your options screen should then look like this:
+
 <img width="881" height="491" alt="image" src="https://github.com/user-attachments/assets/d96b9668-5f4c-40a9-99ca-295efe04f30d" />
+
 * Leave the VM on and move on to the Windows Client
 
 # Windows Client - wks01
 * Go to the hardware tab in Proxmox
-* Edit the bridge to be your LAN segment
+* Edit the bridge to be your LAN segment:
+
 <img width="608" height="384" alt="image" src="https://github.com/user-attachments/assets/f87a73ec-40ba-4ddf-9977-7fc7f62b2072" />
+
 * Power on the VM
 * Select language
 * Set a password for the Admin account: (IH@teTh1s!)
-* Unlock the device (use the little arrow and then 3 squares for ctrl + alt + del) 
+* Unlock the device (use the little arrow and then 3 squares for ctrl + alt + del):
+
 <img width="223" height="302" alt="image" src="https://github.com/user-attachments/assets/fc3aef65-0d59-41ec-ab63-36f433ce66e8" />
+
 * Ignore Server Manager
 
 ## Setting the hostname/computer name:
@@ -73,6 +85,7 @@
 * Turn off "User must change password at next logon"
 * Turn on "Password never expires"
 * Create the new user and close the New User window
+
 ## There are two ways to add this user to the Administrators group:
 ### Method 1:
 * Go to the "Groups" tab in the left column
