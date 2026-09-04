@@ -8,7 +8,7 @@
 
 * Record MAC addresses of the network devices for later
 
-#Step 2: Assign interfaces
+# Step 2: Assign interfaces
 * Power on the VM 
 * Say no to setting up VLANs now
 * Enter the correct WAN interface (Ex: em0)
@@ -25,7 +25,7 @@
 * Confirm the interfaces have the correct MAC addresses from earlier
 * Re-fill the information from above and get back to the options screen
 
-#Step 3: Set interface IP address
+# Step 3: Set interface IP address
 * Select 2 
 * Select the WAN interface (should be 1)
 * DO NOT configure the IPv4 address WAN interface via DHCP
@@ -115,6 +115,7 @@
 * Enter the appropriate Default gateway (10.0.5.2)
 * Enter the appropriate DNS Server (10.0.5.2)
 * The screen should look like this:
+
 <img width="637" height="485" alt="image" src="https://github.com/user-attachments/assets/bff020a6-25bc-435d-aecd-044c1a93d9f5" />
 
 ## fw01 gui configuration
