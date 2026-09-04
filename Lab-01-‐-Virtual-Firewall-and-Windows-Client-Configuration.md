@@ -97,13 +97,35 @@
 * Right-click on the network adapter (Ethernet) --> Properties
 * Double-click on "Internet Protocol Version 4 (TCP/IPv4)
 * Click "Use the following IP address"
-* Enter the appropriate IP address (10.0.5.100) (maybe should be your specific ip)
+* Enter the appropriate IP address (10.0.5.100) 
 * Enter the appropriate Subnet mask (255.255.255.0)
 * Enter the appropriate Default gateway (10.0.5.2)
 * Enter the appropriate DNS Server (10.0.5.2)
 * The screen should look like this:
 <img width="637" height="485" alt="image" src="https://github.com/user-attachments/assets/bff020a6-25bc-435d-aecd-044c1a93d9f5" />
-*
+
+## fw01 gui configuration
+* Open a web browser (it's Edge, unfortunately)
+* Click away the evil pop-ups
+* Go to 10.0.5.2 and bypass the warnings
+* Enter "admin" for the username and use the default password (pfsense) on Canvas for the first login
+* Click Next until it reaches the "General Information" Step
+* Change the hostname to the appropriate hostname (fw1-yourfirstname) 
+* Change the domain to the appropriate domain (yourfirstname.local)
+* Primary DNS: 8.8.8.8
+* Secondary DNS: 1.1.1.1 (Why?)
+* Leave override DNS checked
+* Click "Next" past the "Time Server Information" step
+* On the "Configure WAN Interface" step, uncheck "Block private networks from entering via WAN"
+* Click "Next" past the Configure LAN Interface
+* Set a new root password (IH@teTh1s!)
+* Reload pfSense
+* Click the "Services" drop-down on the top bar and then go to "DNS Forwarder"
+* Enable DNS Forwarder
+* Scroll down and save
+* Open a command prompt or whatever and run ipconfig /flushdns
+* The Windows VM should now have working internet. If it does not, restart the PC and test again. 
+
 
 
 
