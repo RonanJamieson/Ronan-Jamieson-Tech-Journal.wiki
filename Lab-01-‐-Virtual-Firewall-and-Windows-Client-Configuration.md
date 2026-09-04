@@ -1,3 +1,7 @@
+# Week 1 Architecture:
+
+<img width="659" height="570" alt="image" src="https://github.com/user-attachments/assets/a4210726-1bdd-43da-ab5d-c35159b70823" />
+
 # Step 1: Cable Firewall
 * Go to the Hardware tab in Proxmox
 * Edit the first network device, setting its bridge to the appropriate WAN (Ex: SYS-255-02 WAN) and changing the model to Intel E1000e
