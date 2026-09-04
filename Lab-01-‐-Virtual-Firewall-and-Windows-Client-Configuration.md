@@ -105,7 +105,9 @@
 * Open Command Prompt or whatever
 * Run: "whoami" and "hostname"
 * Output should look like this:
+
 <img width="313" height="174" alt="image" src="https://github.com/user-attachments/assets/89bf0886-00e2-4506-a892-056383bf1dc9" />
+
 * Open "ncpa.cpl" or Settings --> network and internet --> change adapter options
 * Right-click on the network adapter (Ethernet) --> Properties
 * Double-click on "Internet Protocol Version 4 (TCP/IPv4)
