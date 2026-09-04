@@ -1,4 +1,4 @@
-# Step 1: Cable Firewall:
+# Step 1: Cable Firewall
 * Go to the Hardware tab in Proxmox
 * Edit the first network device, setting its bridge to the appropriate WAN (Ex: SYS-255-02 WAN) and changing the model to Intel E1000e
 * Edit the second network device, setting its bridge to the appropriate LAN (Ex: SYS-255-02-LAN-ronan.jamieson) and changing the model to Intel E1000e
@@ -51,7 +51,7 @@
 
 * Leave the VM on and move on to the Windows Client
 
-# Windows Client - wks01
+# Step 4: Configure Windows Client - wks01
 * Go to the hardware tab in Proxmox
 * Edit the bridge to be your LAN segment:
 
@@ -86,7 +86,7 @@
 * Turn on "Password never expires"
 * Create the new user and close the New User window
 
-## There are two ways to add this user to the Administrators group:
+## Add your New Local Admin Account to the Administrators group:
 ### Method 1:
 * Go to the "Groups" tab in the left column
 * Double-click Administrators or right-click --> Properties
@@ -101,7 +101,7 @@
 * Press Ok then Ok 
 * Log out and log back in
 
-## Check wks01 configurations:
+## Step 5: Set the correct network configuration
 * Open Command Prompt or whatever
 * Run: "whoami" and "hostname"
 * Output should look like this:
@@ -118,7 +118,7 @@
 
 <img width="637" height="485" alt="image" src="https://github.com/user-attachments/assets/bff020a6-25bc-435d-aecd-044c1a93d9f5" />
 
-## fw01 gui configuration
+## Step 6: fw01 gui configuration
 * Open a web browser (it's Edge, unfortunately)
 * Click away the evil pop-ups
 * Go to 10.0.5.2 and bypass the warnings
