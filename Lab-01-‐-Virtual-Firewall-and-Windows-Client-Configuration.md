@@ -151,8 +151,9 @@
 ## What did the "override the DNS server on PPP/WAN" setting do?
 * The setting, when left on as we had it, will accept DNS server addresses provided by the ISP
 * When turned off, if a dynamic WAN is present, the system will not use the server provided by the ISP and will only use the servers specified manually. This can be useful when: 
-** Using openDNS servers for access control 
-** Google public DNS when dealing with "flaky" ISP DNS servers
+* Using openDNS servers for access control 
+* Google public DNS when dealing with "flaky" ISP DNS servers
+
 * Source: https://pfsense-docs.netlify.app/config/general-setup
 * Question: Did we leave it on to allow the DNS Forwarder to use DNS servers obtained automatically from an ISP?
 
@@ -167,8 +168,8 @@
 * The "root" as it appears in DNS serves both purposes and is integral to the internet since it directs every DNS query to the next correct authority.
 * The DNS root represents the top level of hierarchical authority, with every resolving name server knowing how to reach the root name server
 * Sources:
-** https://blog.apnic.net/2016/02/19/ip-addressing-wheres-the-root/
-** [[DNS Video | https://www.youtube.com/watch?v=72snZctFFtA&time_continue=0&source_ve_path=MjM4NTE&embeds_referring_euri=https%3A%2F%2Fchamplain.instructure.com%2Fcourses%2F2682728%2Fquizzes%2F9636325]]
+* https://blog.apnic.net/2016/02/19/ip-addressing-wheres-the-root/
+* [[DNS Video | https://www.youtube.com/watch?v=72snZctFFtA&time_continue=0&source_ve_path=MjM4NTE&embeds_referring_euri=https%3A%2F%2Fchamplain.instructure.com%2Fcourses%2F2682728%2Fquizzes%2F9636325]]
 
 
 
