@@ -146,6 +146,31 @@
 * Open a command prompt or whatever and run ipconfig /flushdns
 * The Windows VM should now have working internet. If it does not, restart the PC and test again. 
 
+# 3 tech terms from the lab that I researched further:
+
+## What did the "override the DNS server on PPP/WAN" setting do?
+* The setting, when left on as we had it, will accept DNS server addresses provided by the ISP
+* When turned off, if a dynamic WAN is present, the system will not use the server provided by the ISP and will only use the servers specified manually. This can be useful when: 
+** Using openDNS servers for access control 
+** Google public DNS when dealing with "flaky" ISP DNS servers
+* Source: https://pfsense-docs.netlify.app/config/general-setup
+* Question: Did we leave it on to allow the DNS Forwarder to use DNS servers obtained automatically from an ISP?
+
+## What is a DNS Forwarder, and what does it do?
+* DNS forwarding is the process in which particular sets of DNS queries are handled by a specified server as opposed to being handled by the server initially contacted by the client. Typically, all DNS servers that are responsible for address resolution within a network are configured to forward address requests that are outside the network to a dedicated forwarder
+* source: https://www.digicert.com/blog/understanding-dns-forwarding
+* DNS Forwarder (in pfSense): A software that utilizes the dnsmasq daemon, a caching DNS forwarder, that can only act in a forwarding role, meaning it cannot act as a resolver. The forwarder uses the DNS Servers configured at System> General Setup, as well as those obtained automatically from an ISP for dynamically configured WAN interfaces.
+* Source: https://docs.netgate.com/pfsense/en/latest/services/dns/forwarder.html
+
+## A deeper dive into "The Root":
+* Any hierarchy can have a "root" that represents a source of authority or a first point of reference when exploring that hierarchy
+* The "root" as it appears in DNS serves both purposes and is integral to the internet since it directs every DNS query to the next correct authority.
+* The DNS root represents the top level of hierarchical authority, with every resolving name server knowing how to reach the root name server
+* Sources:
+** https://blog.apnic.net/2016/02/19/ip-addressing-wheres-the-root/
+** [[DNS Video | https://www.youtube.com/watch?v=72snZctFFtA&time_continue=0&source_ve_path=MjM4NTE&embeds_referring_euri=https%3A%2F%2Fchamplain.instructure.com%2Fcourses%2F2682728%2Fquizzes%2F9636325]]
+
+
 
 
 
