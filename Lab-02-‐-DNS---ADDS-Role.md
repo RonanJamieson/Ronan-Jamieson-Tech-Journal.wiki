@@ -22,7 +22,7 @@
 * Top-level domain (TLD) name servers: Responsible for managing the next level of the DNS hierarchy by directing queries to the authoritative name server for a specific domain within their TLD. For example, the TLD name server for ".com" would direct domains that end in ".com"
 * Second-level domain server: Makes up the majority of domain servers, holding the zone files with the IP addresses for full domain names.
 
-* Sources:
+## Sources:
 https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview
 https://www.quest.com/solutions/active-directory/what-is-active-directory.aspx
 https://www.ibm.com/think/topics/dns
