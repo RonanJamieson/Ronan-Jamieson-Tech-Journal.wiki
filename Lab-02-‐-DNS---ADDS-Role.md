@@ -23,9 +23,9 @@
 * Second-level domain server: Makes up the majority of domain servers, holding the zone files with the IP addresses for full domain names.
 
 ## Sources:
-https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview
-https://www.quest.com/solutions/active-directory/what-is-active-directory.aspx
-https://www.ibm.com/think/topics/dns
+* https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview
+* https://www.quest.com/solutions/active-directory/what-is-active-directory.aspx
+* https://www.ibm.com/think/topics/dns
 
 
 # Step 1 - Prerequisite:
