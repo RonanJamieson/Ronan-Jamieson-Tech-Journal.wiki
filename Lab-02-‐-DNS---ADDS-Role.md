@@ -1,3 +1,11 @@
+# Tech Journal Deliverable - Explore Active Directory and DNS, and a number of related tech/terms.
+## Active Directory:
+## DNS
+
+## Terms
+
+
+
 # Step 1 - Prerequisite:
 * Have lab01 completed, with WKS01 being able to ping champlain.edu
 * In Proxmox, configure the network device for ad01 in the Hardware tab; set the bridge to personal LAN or class WAN?
