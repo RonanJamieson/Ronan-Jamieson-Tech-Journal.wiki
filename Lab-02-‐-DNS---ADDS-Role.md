@@ -1,4 +1,4 @@
-# Tech Journal Deliverable - Explore Active Directory and DNS, and a number of related tech/terms.
+## Tech Journal Deliverable - Explore Active Directory and DNS, and a number of related tech/terms.
 ## Active Directory:
 * A database and set of services that provide users with the network resources they need, such as critical information about the environment. The most common Active Directory service is **AD DS**, which is part of the Windows Server OS
 
