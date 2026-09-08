@@ -44,7 +44,7 @@
 <img width="253" height="309" alt="image" src="https://github.com/user-attachments/assets/b438e554-53df-40e0-98a7-4b67e61990a3" />
 
 * Set Time to UTC-5:00 EST?
-* Set computer name to ad01-yourname (very important)
+* Set computer name to ad01-firstname (very important)
 * Reboot the PC
 
 ## Check the networking:
@@ -70,7 +70,7 @@
 
 <img width="939" height="592" alt="image" src="https://github.com/user-attachments/assets/862d97db-0134-43f4-b4ab-ba9fae378da3" />
 
-* Select "Add a new forest" and then name the forest yourname.local, where yourname is your first name
+* Select "Add a new forest" and then name the forest firstname.local
 * Enter a DSRM password, which is used for recovering the directory in case of error
 * Allow default NetBIOS; it should be your first name in all caps
 * Continue with default options
@@ -84,15 +84,15 @@
 
 <img width="461" height="373" alt="image" src="https://github.com/user-attachments/assets/f124e9e7-38a6-4208-a624-72e053a6ae9e" />
 
-* Expand the trees in the left sidebar, opening ad01-ronan.ronan.local --> Forward Lookup Zones --> ronan.local 
-* Confirm you have an entry for ad01.yourname
-* Right-click yourname.local and click 'New Host"
+* Expand the trees in the left sidebar, opening ad01-firstname.firstname.local --> Forward Lookup Zones --> firstname.local 
+* Confirm you have an entry for ad01.firstname
+* Right-click firstname.local and click 'New Host"
 
 <img width="551" height="381" alt="image" src="https://github.com/user-attachments/assets/21dfd7fc-f32c-4b6a-9fe0-43831b16f906" />
 
 ## Enter the following values:
-* Host: fw01-yourname (first name)
-* FQDN: fw01-yourname.yourname.local.
+* Host: fw01-firstname 
+* FQDN: fw01-firstname.firstname.local.
 * IP Address: 10.0.5.2
 * Create an associated pointer record (PTR)
 * It should look as follows:
@@ -110,8 +110,8 @@
 
 <img width="362" height="288" alt="image" src="https://github.com/user-attachments/assets/974338fa-c88a-4128-9945-c0c299214736" />
 
-* Finish the New Zone Wizard and then go back to yourname.local 
-* right click on ad01-yourname and go to properties
+* Finish the New Zone Wizard and then go back to firstname.local 
+* right click on ad01-firstname and go to properties
 * Uncheck "Update associated pointer (PTR) record", apply the change, then recheck it, applying the change again
 * Repeat this process for fw01 and click the refresh view button in the toolbar above
 * Now your reverse lookup zone should have entries for fw01 and ad01:
@@ -123,11 +123,11 @@
 
 <img width="557" height="397" alt="image" src="https://github.com/user-attachments/assets/406c954f-db3b-47ac-a74b-ca01456ee888" />
 
-* Open the yourname.local tree and right-click on the Users folder, then go to New and then User
+* Open the firstname.local tree and right-click on the Users folder, then go to New and then User
 ## Set the following values
 * First name: yourfirstname
 * Last name: yourfirstname
-* Full name: firstname lastname (adm)
+* Full name: Firstname Lastname (adm)
 * User logon name: firstname.lastname-adm (all lowercase)
 
 <img width="321" height="280" alt="image" src="https://github.com/user-attachments/assets/fed096eb-a20f-4f3c-9a69-d3778723926d" />
@@ -139,7 +139,7 @@
 
 * Create an additional user; this one being a non-privileged account, meaning skip the (adm) addition and adding them to the Domain Admins group, but follow all other steps
 
-# Step 6 - Preparing wks01 to join yourname.local
+# Step 6 - Preparing wks01 to join firstname.local
 * Set wks01 DNS to 10.0.5.5 (ad01s address) by clicking the Internet icon in the bottom right, then click "Network and Internet settings," followed by "Change adapter options," the correct adapter (Ethernet), and then IPv4 properties
 
 <img width="723" height="431" alt="image" src="https://github.com/user-attachments/assets/23bab474-fdbb-42bc-a595-3b59d4dcd5cd" />
@@ -147,15 +147,15 @@
 ## Test the following commands and confirm they appear and behave the same as in the screenshot preceding them:
 * hostname
 * whoami
-* ping fw01-yourname
+* ping fw01-firstname
 * nslookup 10.0.5.2
-* nslookup fw01-yourname.yourname.local
-* ping fw01-yourname.yourname.local
-* ping the domain itself (yourname.local)
+* nslookup fw01-firstname.firstname.local
+* ping fw01-firstname.firstname.local
+* ping the domain itself (firstname.local)
 
 <img width="490" height="555" alt="image" src="https://github.com/user-attachments/assets/8c833df5-f302-4eb8-b2d2-33f306076661" />
 
-* Rename the wks01 pc to wks01-yourname (firstname) by opening control pannel --> System and Security --> System, this will open the settings app, scroll till you see "rename this PC (advanced), change the computer name to wks01-yourname and change the computers domain to yourname, this should create a prompt for an admin password as seen below which will be the Domain Administrator you created earlier. 
+* Rename the wks01 pc to wks01-firstname by opening Control Panel --> System and Security --> System. This will open the Settings app. Scroll until you see "Rename this PC (advanced), change the computer name to wks01-firstname, and change the computer's domain to your firstname. This should create a prompt for an admin password, as seen below, which will be the Domain Administrator you created earlier. 
 
 <img width="939" height="593" alt="image" src="https://github.com/user-attachments/assets/75cfa398-aba6-47e0-a206-0ed13f76d1e6" />
 
