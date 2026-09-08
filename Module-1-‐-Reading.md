@@ -5,7 +5,8 @@
 * Assuming neither the OS or seach engine knows the IP address for the domain, the OS is configured to ask the **Resolving Name Server** to look for the address. The **resolving name server** is configured manually or automatically within an **OS**. 
 * All **Resolving Name Servers** or **DNS resolvers** are pre-configured to know the **Root name servers**, which are the top level of the DNS hierarchy. The **Root** added to the end of a web search is there to signify the start of the DNS process and tells the **Resolving name server** to start at the **Root name server**, which will direct it to the next level, that being the **Top-level domain servers**
 * There are 13 **Root name servers** going from a-m, following x.root-servers.net, which are typically all preconfigured in a "root hints file"
-* Top-level domain servers, or TLD servers for short, tell **resolving name servers** where to find the **authoritative name server**, which is the next level in the DNS hierarchy
+* **Top-level domain servers**, or **TLD servers** for short, tell **resolving name servers** where to find the **authoritative name server**, which is the next level in the DNS hierarchy
+* **Authoritative name servers** store the official records for a domain, providing the final answer, that being the **IP address**, to lookup requests by **resolving name servers**
 * Whenever a **domain** is purchased, the **registrar** is told which **authoritative name servers** the **domain** will use; in turn, the **registrar** then tells the organization responsible for the **TLD servers**, that being the **registry**, telling them to update the **TLD name servers**. 
 
 ## Step-by-step example of a DNS request:
