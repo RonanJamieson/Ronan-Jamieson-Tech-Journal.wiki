@@ -46,14 +46,13 @@
 * Set Time to UTC-5:00 EST?
 * Set computer name to ad01-yourname (very important)
 * Reboot the PC
-* After the reboot, your Local Server Settings Screen should look like this:
 
-# Step 2 - Check the networking:
+## Check the networking:
 * Open Command Prompt or PowerShell and check the following:
 * Using 'whoami', determine the pc name has changed 
 * Ping google.com to confirm DNS is working properly
 
-# Step 3 - Install the ADDS Role:
+# Step 2 - Install the ADDS Role:
 * Open Server Manager (should be pre-installed) and click Manage in the top right, selecting "Add Roles and Features"
 * Leave everything default besides the following
 * On the Server Roles tab, add "Active Directory Domain Services" by clicking the checkbox and then "Add Features" in the pop-up
@@ -66,7 +65,7 @@
 
 * Click Yes on the pop-up, then click Install
 
-# Step 4 - Promotion:
+# Step 3 - Promotion:
 * Click the flag in the top right. You should see "Promote this server to a domain controller"; click it
 
 <img width="939" height="592" alt="image" src="https://github.com/user-attachments/assets/862d97db-0134-43f4-b4ab-ba9fae378da3" />
@@ -76,7 +75,7 @@
 * Allow default NetBIOS; it should be your first name in all caps
 * Continue with default options
 
-# Step 5 - DNS Error:
+# Step 4 - DNS Error:
 * When logging back in, you should be logging in as the Domain Administrator with credentials in Active Directory. The important difference between this and a Local Administrator is that Domain Admins have power over everything within an AD domain, while Local Admins have power over everything within a singular installed OS. 
 * After the reboot, the DNS server will now point to 127.0.0.1, which is the local loopback adapter for ad01, ie it points to itself, and DNS queries not handled locally are forwarded to fw01, which forwards to its DNS server.
 
@@ -119,7 +118,7 @@
 
 <img width="552" height="387" alt="image" src="https://github.com/user-attachments/assets/2bf910f4-8e29-46c3-9aee-db476b1ce5ea" />
 
-# Step 6 - Create Named Domain Users on ad01:
+# Step 5 - Create Named Domain Users on ad01:
 * Click on AD DS in the left sidebar of Server Manager, right-click the server, and go to "Active Directory Users and Computers"
 
 <img width="557" height="397" alt="image" src="https://github.com/user-attachments/assets/406c954f-db3b-47ac-a74b-ca01456ee888" />
@@ -140,7 +139,7 @@
 
 * Create an additional user; this one being a non-privileged account, meaning skip the (adm) addition and adding them to the Domain Admins group, but follow all other steps
 
-# Step 7 - Preparing wks01 to join yourname.local
+# Step 6 - Preparing wks01 to join yourname.local
 * Set wks01 DNS to 10.0.5.5 (ad01s address) by clicking the Internet icon in the bottom right, then click "Network and Internet settings," followed by "Change adapter options," the correct adapter (Ethernet), and then IPv4 properties
 
 <img width="723" height="431" alt="image" src="https://github.com/user-attachments/assets/23bab474-fdbb-42bc-a595-3b59d4dcd5cd" />
