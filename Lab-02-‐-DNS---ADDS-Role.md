@@ -1,9 +1,31 @@
 # Tech Journal Deliverable - Explore Active Directory and DNS, and a number of related tech/terms.
 ## Active Directory:
-## DNS
+* A database and set of services that provide users with the network resources they need, such as critical information about the environment. The most common Active Directory service is **AD DS**, which is part of the Windows Server OS
+
+## Active Directory Domain Services:
+* AD DS, for short, stores information about objects on a network, making this information easier for users and administrators to find and use by employing a structured data store to create a logical and hierarchical organization of directory information. This data store, or directory, contains information about AD DS objects such as servers, volumes, printers, and the network user and computer accounts. AD DS also includes several other features like a **Schema**, **global catalog**, **query and index mechanism**, and a **replication service** 
+
+## DNS:
+* DNS is the Domain Name System and is the component of the internet standard protocol that is responsible for translating domain names to IP addresses, often referred to as the "phonebook of the internet." It allows users to connect to websites based on their internet domain names instead of remembering every IP address.
+* There are several types of DNS servers that follow a hierarchy that describes the order in which DNS requests are handled. They start at the Root level, which is the top, followed by the Top Level Domain (TLD), then the second-level domain, and finally hostnames and subdomains
+* DNS resolvers, often referred to as recursive servers or recursive resolvers, are typically managed by the ISP (Internet service provider) or a 3rd party DNS service provider and are in charge of acting on behalf of the end user to find the IP address of a given domain name. When a user types in a web address to a web browser, the browser connects to the recursive DNS server to resolve the request, which it may be able to fulfill from its cache or recent DNS lookups, or it will begin the DNS lookup through **authoritative servers** starting at the root name server.
 
 ## Terms
+* Directory: A hierarchical structure that stores information regarding objects on a network
+* Directory Service: Provides the methods for storing directory data and makes said data available to users and admins
+* Schema: A set of rules that defines the classes of attributes and objects within the directory, the limitations on instances of these objects, and the format of their names.
+*Global catalog: Contains information about every object in the directory, which can be used to find directory information regardless of which directory domain actually contains the data.
+* Query and index mechanism: Makes it so objects and their properties are capable of being published and found by network users and applications
+* Replication service: Distributes directory data across a network so that all domain controllers can participate in replication to contain a complete copy of all directory information for their domain so that any changes to directory data are replicated across all domain controllers in a given domain. 
+* Authoritative servers: Servers that hold the records for a domain and respond to requests about domain names stored within their respective zones. There are several types of authoritative name servers, each responsible for a different part of the internet namespace, including Root name servers, top-level domain (TLD) name servers, and other domain name servers.
+* Root name servers: Sit at the top of the DNS hierarchy and serve as the root zone or central database for DNS. These are the first name servers a DNS resolver will go to, which are pre-configured into the resolver. They answer queries for records stored within this root zone, referring requests to the appropriate TLD name server. 
+* Top-level domain (TLD) name servers: Responsible for managing the next level of the DNS hierarchy by directing queries to the authoritative name server for a specific domain within their TLD. For example, the TLD name server for ".com" would direct domains that end in ".com"
+* Second-level domain server: Makes up the majority of domain servers, holding the zone files with the IP addresses for full domain names.
 
+* Sources:
+https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview
+https://www.quest.com/solutions/active-directory/what-is-active-directory.aspx
+https://www.ibm.com/think/topics/dns
 
 
 # Step 1 - Prerequisite:
