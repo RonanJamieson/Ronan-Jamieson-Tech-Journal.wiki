@@ -23,6 +23,18 @@
 
 Source: https://blog.bytebytego.com/p/a-crash-course-in-dns-domain-name
 
+# Ports used by common services, including DNS:
+* **DNS** uses port 53 for both **UDP** and **TCP**, with **UDP** handling packets under 512 bytes and **TCP** handling packets over 512 bytes
+* **TCP:** Transmission Control Protocol, port 53
+* **UDP:** User Datagram Protocol, port 53
+* **LDAP:** Lightweight Directory Access Protocol, port 389
+* **NTP:** Network Time Protocol, port 123
+* **SMB:** Server Message Block, port 445
+* **SSH:** Secure Shell, port 22
+* **TELNET:** A client-server application protocol providing access to virtual terminals of remote systems on a LAN or the internet, port 23
+* **HTTPS:** Hypertext Transfer Protocol Secure, port 443
+* **KERBEROS:** A secure computer network authentication protocol, port 88
+* **DHCPv4_CLIENT:** **DHCP** stands for Dynamic Host Configuration Protocol, port 80 
 
 
 
