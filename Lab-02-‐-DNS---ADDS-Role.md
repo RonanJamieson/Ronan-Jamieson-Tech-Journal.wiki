@@ -14,7 +14,7 @@
 * **Directory:** A hierarchical structure that stores information regarding objects on a network
 * **Directory Service:** Provides the methods for storing **directory** data and makes said data available to users and admins
 * **Schema:** A set of rules that defines the classes of attributes and objects within the **directory**, the limitations on instances of these objects, and the format of their names.
-* **Global catalog: **Contains information about every object in the **directory**, which can be used to find **directory** information regardless of which **directory domain** actually contains the data.
+* **Global catalog:** Contains information about every object in the **directory**, which can be used to find **directory** information regardless of which **directory domain** actually contains the data.
 * **Query and index mechanism:** Makes it so objects and their properties are capable of being published and found by network users and applications
 * **Replication service:** Distributes **directory** data across a network so that all **domain controllers** can participate in replication to contain a complete copy of all **directory** information for their **domain **so that any changes to **directory** data are replicated across all **domain controllers** in a given **domain**. 
 * **Authoritative servers:** Servers that hold the records for a **domain **and respond to requests about **domain names** stored within their respective zones. There are several types of **authoritative name servers**, each responsible for a different part of the internet namespace, including **Root name servers**, **top-level domain (TLD) name servers**, and other **domain name servers**.
