@@ -7,7 +7,7 @@
 
 ## DNS:
 * **DNS** is the **Domain Name System** and is the component of the internet standard protocol that is responsible for translating** domain names** to **IP addresses**, often referred to as the "phonebook of the internet." It allows users to connect to websites based on their internet **domain names** instead of remembering every **IP address**.
-* There are several types of** DNS servers** that follow a hierarchy that describes the order in which **DNS** requests are handled. They start at the **Root level**, which is the top, followed by the **Top Level Domain (TLD)**, then the **second-level domain**, and finally hostnames and subdomains
+* There are several types of **DNS servers** that follow a hierarchy that describes the order in which **DNS** requests are handled. They start at the **Root level**, which is the top, followed by the **Top Level Domain (TLD)**, then the **second-level domain**, and finally hostnames and subdomains
 * **DNS resolvers**, often referred to as **recursive servers** or **recursive resolvers**, are typically managed by the **ISP (Internet service provider)** or a 3rd party **DNS** service provider and are in charge of acting on behalf of the end user to find the **IP address** of a given **domain name**. When a user types in a web address to a web browser, the browser connects to the **recursive DNS server** to resolve the request, which it may be able to fulfill from its cache or recent **DNS lookups**, or it will begin the **DNS lookup** through **authoritative servers** starting at the **root name server**.
 
 ## Terms
