@@ -125,4 +125,8 @@ Use case 2:
 
 <img width="313" height="543" alt="image" src="https://github.com/user-attachments/assets/de05bf66-6ba0-40ea-a339-199ca36ef7c6" />
 
-
+## Deliverable 7: 3 new Linux commands
+* **grep:** searches for a given word, phrase, or pattern in a file with the syntax “grep [options] PATTERNS [file]” and will print each line that matches the pattern in the file, which, if not specified, will be the current working directory. There are many options for grep that will alter or change the output; for example, -c will suppress the normal output and instead print a count of matching lines for each input file
+* **cp:** Stands for copy, and will copy SOURCE to DESTINATION or multiple sources to a DIRECTORY. The cp command follows the syntax “cp [option] source destination.” An example of an option for the cp command would be -b, which will make a backup of each existing destination file
+* **mv:** Stands for move, and will either rename SOURCE to DESTINATION or move SOURCES to a DIRECTORY. The mv command follows the syntax “mv [option] source destination” or “mv [option] source source source destination” with the destination needing to be a directory. An example of an option for the mv command is -n, which will prevent it from overwriting an existing file. 
+ 
