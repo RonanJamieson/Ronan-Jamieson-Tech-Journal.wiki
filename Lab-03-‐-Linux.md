@@ -115,8 +115,11 @@ Use case 2:
 
 <img width="756" height="482" alt="image" src="https://github.com/user-attachments/assets/5942602c-c40b-4407-b81d-904916b8fbf5" />
 
+## Hidden Files:
+* Hidden files will start with a period and can be listed with ls -la
+* Go to the home directory and run ls, then ls -la 
 
+<img width="389" height="117" alt="image" src="https://github.com/user-attachments/assets/0563d055-3013-40f7-9415-8915dc7d663f" />
 
-
-
+* to view .bash_history run ls .bash_history
 
