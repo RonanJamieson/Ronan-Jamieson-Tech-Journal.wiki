@@ -117,9 +117,12 @@ Use case 2:
 
 ## Hidden Files:
 * Hidden files will start with a period and can be listed with ls -la
-* Go to the home directory and run ls, then ls -la 
+* Go to the sys255 directory and run ls ~, then ls -la ~
 
-<img width="389" height="117" alt="image" src="https://github.com/user-attachments/assets/0563d055-3013-40f7-9415-8915dc7d663f" />
+<img width="362" height="167" alt="image" src="https://github.com/user-attachments/assets/12a65e57-c2f2-4d09-8dc0-9253042e1b2e" />
 
-* to view .bash_history run ls .bash_history
+* to view .bash_history run ls .bash_history then cat .bash_history from the home directory
+
+<img width="313" height="543" alt="image" src="https://github.com/user-attachments/assets/de05bf66-6ba0-40ea-a339-199ca36ef7c6" />
+
 
