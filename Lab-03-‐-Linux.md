@@ -72,14 +72,18 @@
 
 * The command "cd" changes the directory; "cd /home" goes to the home directory; "cd .." will navigate up to the RELATIVE directory
 
+Use case 1:
 <img width="205" height="18" alt="image" src="https://github.com/user-attachments/assets/f6325ddc-d4f5-41d8-9709-a0b9e9f53753" />
 
+Use case 2:
 <img width="690" height="50" alt="image" src="https://github.com/user-attachments/assets/22c4df91-3d60-45d6-bd54-58f946927f66" />
 
 * The command "ls" will list the contents of the current directory; in the first use case, it will list the folders in the home directory; there should be one per user. The second use case uses "ls -l" to provide a long listing for files and directories
 
+Use case 1:
 <img width="209" height="44" alt="image" src="https://github.com/user-attachments/assets/63e611e1-77be-4a5d-a6a1-8444e1f4cef2" />
 
+Use case 2:
 <img width="394" height="287" alt="image" src="https://github.com/user-attachments/assets/82d40eff-9ed9-4d3c-9cc2-9140250518f8" />
 
 * The command "man" will provide a manual page for whatever follows; using "man hier" will open the manual page indicating what each directory in the file hierarchy is used for. If "man hier" does not work, the OS may not have the manual package installed. To fix this, run "sudo dnf install man-pages"
