@@ -1,7 +1,7 @@
 # Step 1: Network Configuration
 * Make sure you have a backup of the dhcp01 VM
 * Before booting, go to the Hardware tab of the VM in Proxmox and change the Network device to the appropriate network, that being your personal LAN
-* Once the LAN is running, log in using the default passwords on Canvas (champuser, Ch@mpl@1n!26)
+* Once the VM is running, log in using the default passwords on Canvas (champuser, Ch@mpl@1n!26)
 * After logging in, run the command "sudo nmtui" to open up the network manager TUI, using arrow keys and Enter to navigate
 * Select the option "Edit a connection," then under Ethernet, select the wired connection
 * Move down to IPv4 Configuration and change "automatic" to "manual," then select "show"
