@@ -10,14 +10,15 @@
 ## Configure:
 * Use sudo -i to gain root priviledges
 * Run "cp /etc/dhcp/dhcpd.conf /etc/dhcp/dhcpd.conf.bak"
-* Run "vi /etc/dhcp/dhcpd.conf"
+* Run "sudo vi /etc/dhcp/dhcpd.conf"
 * Type "i" to enter insert mode
-* Add the following:
+* Add the following under the comments:
 
 <img width="427" height="214" alt="image" src="https://github.com/user-attachments/assets/c905dec1-468c-489b-9a4c-b9ab13e1ef4a" />
 
 * Press "esc" to re-enter command mode and then type ":wq"
 * Run "cat /etc/dhcp/dhcpd.conf" to make sure it saved correctly
+
 ## Start:
 * As root, type "systemctl start dhcpd"
 * Then type "systemctl status dhcpd" to see if it is working
@@ -45,6 +46,16 @@
 
 <img width="387" height="442" alt="image" src="https://github.com/user-attachments/assets/507f340b-ee18-4176-827d-f88de9096d20" />
 
+# Step 4 - Deliverable 5:
+## BOOTP: 
+* Used before DHCP was developed, clients are identified by their MAC address and assigned a specific IP address.
+* BOOTP does not use dynamic address assignment, meaning each client must be identified in the BOOTP configuration (slow, annoying)
+* Because DHCP is based on BOOTP, it can support BOOTP clients by specifying the address of the bootstrap server and boot file name options and then turning on BOOTP support for the entire system. 
+* Despite support being available, it is still better to use DHCP because BOOTP maps a single IP to each client, meaning the IP is not reusable by another client. 
+* [[Source | https://www.ibm.com/docs/en/i/7.5.0?topic=concepts-bootp]]
 
+## DHCP Failover:
+
+## DHCP Relay:
 
 
