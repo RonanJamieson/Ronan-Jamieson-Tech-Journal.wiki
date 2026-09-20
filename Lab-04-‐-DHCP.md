@@ -70,10 +70,8 @@
 * In hot standby mode, one DHCP server provides the main services, with the other server just waiting on standby if the main one becomes unavailable; in this case, it is important to have reserved IP addresses for the standby server to use, which is configured as a percentage of the total scope (default 5%)
 * In load balance mode, which is the default mode, the two servers simultaneously serve IP addresses, with the two servers handling DHCP client requests based on a percentage load balance that's default is 50%. If one DHCP server loses contact with its failover partner, it will begin granting leases to all DHCP clients. 
 * [[Source | https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-failover]]
-* SIDE NOTE: I found a typo in the Microsoft documentation for DHCP failovers
-
-<img width="681" height="481" alt="image" src="https://github.com/user-attachments/assets/724293e6-e96a-4f78-acdb-da6925fb20d7" />
 
 ## DHCP Relay:
+
 
 
