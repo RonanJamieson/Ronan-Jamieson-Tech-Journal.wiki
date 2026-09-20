@@ -72,6 +72,12 @@
 * [[Source | https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-failover]]
 
 ## DHCP Relay:
+* A DHCP relay is an agent running on a router or Layer 3 switch that forwards DHCP messages between clients on one subnet and a DHCP server on another. * DHCP Discovery uses broadcasts, which are not passed between subnets by routers, so the relay agent intercepts these broadcasts and unicasts them to the configured server, which allows clients to obtain IP addresses from a centralized DHCP server they cannot directly reach. 
+* Unicast is a one-to-one transmission from one point in the network to another; in this case, the router that received the DHCP Discovery broadcast and sends it to the DHCP server.
+* When a client makes a DHCPDISCOVER broadcast, the relay agent on the client's local gateway will receive it and fill the gateway IP address field so the DHCP server knows which subnet the request came from
+* The DHCP server will send its reply packets to the relay, which it then delivers to the client
+* DHCP Relays enable centralization by allowing a few servers or even a single server to serve multiple subnets instead of a server on every segment.
+* [[Source | https://trainingcamp.com/glossary/dhcp-relay/]]
 
 
 
