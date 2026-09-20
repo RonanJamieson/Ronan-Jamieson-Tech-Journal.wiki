@@ -71,6 +71,8 @@
 * In load balance mode, which is the default mode, the two servers simultaneously serve IP addresses, with the two servers handling DHCP client requests based on a percentage load balance that's default is 50%. If one DHCP server loses contact with its failover partner, it will begin granting leases to all DHCP clients. 
 * SIDE NOTE: I found a typo in the Microsoft documentation for DHCP failovers
 
+<img width="681" height="481" alt="image" src="https://github.com/user-attachments/assets/724293e6-e96a-4f78-acdb-da6925fb20d7" />
+
 
 * [[Source | https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-failover]]
 
