@@ -1,4 +1,4 @@
-# To secure ssh from remote root access on rocky I:
+# To secure ssh from remote root access on rocky:
 * Logged into dhcp01-ronan as ronan through PuTTY on my ad01 VM
 * Ran "sudo nano /etc/ssh/sshd_config"
 * Pressed Ctrl + W to search and typed in "PermitRootLogin"
