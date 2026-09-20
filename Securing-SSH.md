@@ -11,4 +11,12 @@
 * It stores failed attempts such as incorrect passwords or invalid IDs
 * It stores the username, IP address, and timestamp of the failed entry
 
-## journalctl 
+## journalctl accesses the systemd journaling system 
+* The -u filters by a specific systemd unit
+* The sshd following -u is the specific systemd unit we are looking for
+* journalctl requires elevated privileges, hence the use of sudo
+* So altogether, sudo systemd -u sshd searches the systemd journaling system for entries relating to the sshd service
+
+## The big differences:
+* The first method opens a log file for all failed login attempts, whereas the other one searches for sshd logs
+* Both show us our failed logins, but they get the logs from different places
