@@ -55,6 +55,25 @@
 * [[Source | https://www.ibm.com/docs/en/i/7.5.0?topic=concepts-bootp]]
 
 ## DHCP Failover:
+* Allows two Microsoft DHCP servers, a primary and failover partner, to replicate IP address leases and settings to ensure high availability 
+* All scope information, including active leases, is shared, enabling either DHCP server to assume responsibility if one becomes unavailable
+* The sharing of the scope information also allows both DHCP servers to provide leases at the same time to provide load balancing
+* Figure illustrating how components and settings are shared between two DHCP servers with fail-over enabled:
+
+<img width="353" height="319" alt="image" src="https://github.com/user-attachments/assets/c4206b5d-bbce-4a01-885e-c25be3e28f35" />
+
+* The scope, once again including active leases, and configurations are shared using an object called the "DHCP failover relationship" 
+* Failover relationships are only ever between two DHCP servers; however, you can have multiple failover relationships, each can be with different DHCP servers.
+* DHCP failover only supports DHCPv4, not DHCPv6
+* The two DHCP servers in the relationship will attempt to maintain a persistent TCP/IP connection
+* There are 2 modes for DHCP Failover: Hot standby mode, load balance mode
+* In hot standby mode, one DHCP server provides the main services, with the other server just waiting on standby if the main one becomes unavailable; in this case, it is important to have reserved IP addresses for the standby server to use, which is configured as a percentage of the total scope (default 5%)
+* In load balance mode, which is the default mode, the two servers simultaneously serve IP addresses, with the two servers handling DHCP client requests based on a percentage load balance that's default is 50%. If one DHCP server loses contact with its failover partner, it will begin granting leases to all DHCP clients. 
+* SIDE NOTE: I found a typo in the Microsoft documentation for DHCP failovers
+
+<img width="681" height="481" alt="image" src="https://github.com/user-attachments/assets/724293e6-e96a-4f78-acdb-da6925fb20d7" />
+
+* [[Source | https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-failover]]
 
 ## DHCP Relay:
 
