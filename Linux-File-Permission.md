@@ -24,7 +24,7 @@
 * Make sure the permissions are drwxrw____ by running "cmod u+rwx /management" and "cmod g+rw /management"
 * Check with ls -ls /management
 
-# Diagram for rwx permissions:
+# Diagram for rwx permissions [[source | https://unix-intro-bajicv.readthedocs.io/en/latest/chmod/]]:
 
 <img width="1024" height="340" alt="image" src="https://github.com/user-attachments/assets/15506778-f05e-44a0-8843-cd40d9854be2" />
 
