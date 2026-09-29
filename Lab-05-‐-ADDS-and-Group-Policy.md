@@ -12,3 +12,4 @@
 <img width="137" height="95" alt="image" src="https://github.com/user-attachments/assets/11a10087-899a-4cda-9749-711e90fa22f6" />
 
 * 
+https://docs.google.com/document/d/1f8jiFbwnT-4oQ7F48Mtjsa0TpDmOyQ1YWYp7x7t_aU8/edit?tab=t.0#heading=h.qg0tbd3bytvz
