@@ -1,6 +1,8 @@
 # Deliverable 4: How I'm preparing for the practical exam:
 To prepare for the practical exam, I have been making extensive step-by-step guides for each lab, including detailed screenshots. This has helped me remember how to complete the labs, both in terms of the memory benefits of writing things down and having documentation written specifically for me. I use red squares in the snipping tool quick markup mode to highlight relevant stuff in screenshots which helps me a lot when I can't find something when looking at relatively unfamiliar software or UIs. Additionally, it lets me customize the steps and included information. To be more specific, there was a lab where the steps had been reduced, with cabling no longer being hand-fed, so I added it myself to my tech journal. This is one of the less detailed lab guides I've made; the other ones covering more difficult or lengthy processes are more descriptive. 
 
+## Network Diagram
+
 # Step 1: OU Structure Creation
 * ON AD01 VM in Server Manager, click Tools in the top right and select "active directory users and computers"
  
