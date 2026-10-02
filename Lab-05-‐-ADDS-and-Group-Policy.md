@@ -3,7 +3,7 @@ To prepare for the practical exam, I have been making extensive step-by-step gui
 
 ## Network Diagram
 
-<img width="1664" height="1189" alt="image" src="https://github.com/user-attachments/assets/31c8a1d0-7918-4aec-98aa-7dad51374e0e" />
+<img width="961" height="645" alt="Screenshot 2026-10-01 203832" src="https://github.com/user-attachments/assets/b3df72fd-7a12-468d-a957-2353cdc6a9b6" />
 
 # Step 1: OU Structure Creation
 * ON AD01 VM in Server Manager, click Tools in the top right and select "active directory users and computers"
