@@ -64,7 +64,10 @@
 
 *click apply
 
-* 
+* alice and bob password is P@ssw0rd!
+
+# Deliverable 5:
+* On AD02 type gpmc.msc next to windows logo to open Group Policy Management Console
 
 
 
