@@ -38,7 +38,7 @@
 
 <img width="409" height="369" alt="image" src="https://github.com/user-attachments/assets/978d06e8-0fe7-4615-b8e7-398709351ee7" />
 
-* Back on Server Manager in the All Servers tab on the left use Add Roles and Feature on FS01, click through until server roles then add the File Server and File Server Resource Manager roles under the File and Storage Services drop-down. !!MAKE SURE TO APPLY!!
+* Back on Server Manager in the All Servers tab on the left use Add Roles and Feature on FS01, click through until server roles then add the File Server and File Server Resource Manager roles under the File and Storage Services drop-down.
 
 <img width="636" height="451" alt="image" src="https://github.com/user-attachments/assets/254cd551-d88d-4ee0-a281-3fba650486a2" />
 
