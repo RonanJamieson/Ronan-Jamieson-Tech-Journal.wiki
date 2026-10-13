@@ -73,8 +73,48 @@
 
 * Click Apply
 
-# Deliverable 5:
-* On AD02 type gpmc.msc next to windows logo to open Group Policy Management Console
+# Deliverable 5 - create a group policy mapping the S:\ drive to the \\FS01\Sales share for all users in the Sales-Users group:
+* On AD02 type gpmc.msc next to windows logo to open Group Policy Management Console or in Server manager --> Tools in top-right --> Group Policy Management
+* Right-click on SYS-255 and click "Create a GPO in this domain, and Link it here..." name the GPO MappingSales, once created click on it
+* Once open, add the Sales-Users group and domain computers group to the security filtering in the scope tab and remove authenticated users
+
+<img width="613" height="426" alt="image" src="https://github.com/user-attachments/assets/cf8ba0b0-49c0-4258-a3d2-90bf00df8480" />
+
+* now right-click the GPO and click edit. Navigate to User Configuration --> Preferences --> Windows Settings > Drive Maps and click on Drive Maps to open this screen
+
+<img width="639" height="460" alt="image" src="https://github.com/user-attachments/assets/1372a220-2ef0-425e-af95-b191297f7d32" />
+
+* right-click in the center and select New --> Mapped Drive
+
+<img width="478" height="427" alt="image" src="https://github.com/user-attachments/assets/1580c89a-ed92-4aff-82c5-82d29504f3c1" />
+
+* For location, enter the UNC path, which is "\\fs01-firstname\Sales", set the Label As: "Sales", check "Reconnect" on, and under Drive Letter use the dropdown to select S. close the window and your screen should look as follows:
+
+<img width="479" height="355" alt="image" src="https://github.com/user-attachments/assets/2429b7af-00e4-4722-8a78-dd6bface212d" />
+
+* Back on Group Policy Management, in MappingSales click on the Delegation tab at the top and then click on Advanced then select Domain Computers and scroll down to "Apply Group Policy then click "Deny" and apply
+
+<img width="617" height="498" alt="image" src="https://github.com/user-attachments/assets/883a474e-7aa6-4752-a8b8-6b524c82cd77" />
+
+* Then on wks02 log into an admin account, ronan jamieson-adm for me, open cmd or powershell, and run "gpupdate /force" then restart the device
+* Sources: [[Windows Documentation | https://learn.microsoft.com/en-us/answers/questions/638324/group-policy-access-denied-security-filtering]]
+
+# How to check if it worked / Deliverable screenshots
+* Log back into wks02 after restart as alice, who is a member of Sales-Users, and run gpresult /r to see if the group policy applied, then open File Explorer and the Sales (S:) drive should appear if the policy is working correctly 
+
+* Screenshot for deliverable showing gpresult /r:
+
+<img width="479" height="498" alt="image" src="https://github.com/user-attachments/assets/1092b980-7ccf-42bb-892c-c98fe15da1c9" />
+
+* Screenshot for deliverable showing the Sales (S:) Drive:
+
+<img width="637" height="473" alt="image" src="https://github.com/user-attachments/assets/68c1f03b-c0d3-4180-8998-8eb4a8863a96" />
+
+
+
+
+
+
 
 
 
