@@ -38,7 +38,8 @@
 
 <img width="828" height="280" alt="image" src="https://github.com/user-attachments/assets/bab75353-4ea5-4968-a0fd-059195356efb" />
 
-* On AD02 create a new Global Security group in the Groups OU (right-click groups --> new --> group --> select global and security and name it
+* On AD02 create a new Global Security group in the Groups OU called Sales-Users (right-click groups --> new --> group --> select global and security and name it "Sales-Users") and add Alice. To open the domains file system go to the AD DS tab on the left, right click AD02 and then go to Active Directory Users and Computers
+
 <img width="576" height="499" alt="image" src="https://github.com/user-attachments/assets/9e539acd-de31-45a9-b870-af88697ed1a8" />
 
 <img width="482" height="314" alt="Screenshot 2026-10-12 200535" src="https://github.com/user-attachments/assets/94836f53-42e6-4058-8891-702843ecdf3b" />
@@ -47,24 +48,40 @@
 
 <img width="409" height="369" alt="image" src="https://github.com/user-attachments/assets/978d06e8-0fe7-4615-b8e7-398709351ee7" />
 
+* Back on Server Manager in the All Servers tab on the left use Add Roles and Feature on FS01, click through until server roles then add the File Server and File Server Resource Manager roles under the File and Storage Services drop-down. !!MAKE SURE TO APPLY!!
+
 <img width="636" height="451" alt="image" src="https://github.com/user-attachments/assets/254cd551-d88d-4ee0-a281-3fba650486a2" />
+
+* On FS01 enter the command line by selecting option 15 in sconfig, then run the following command: netsh advfirewall firewall set rule group="Remote File Server Resources Manager Management" new enable=yes
 
 <img width="886" height="140" alt="image" src="https://github.com/user-attachments/assets/2833c74a-1661-464d-bb55-509c1210cda1" />
 
+* To test the command, click on the File and Storage Services tab on the left and in servers right-click on FS01 and then click File Server Resource Manager. It should open the following screen.
+
+<img width="404" height="246" alt="image" src="https://github.com/user-attachments/assets/d8ec6134-8f9e-4dd4-a47b-bf71e28ee537" />
+
+# Create a new share on FS01 using Server Manager
+* In the File Storage Services Tab on the left, go to Shares then right-click in the white and create a new share. Select SMB Share - Quick for profile, select FS01 for Share location.
+
 <img width="597" height="353" alt="image" src="https://github.com/user-attachments/assets/70c806ca-a711-423a-a9f0-ee0d23e9145f" />
+
+* Name the share and give it a description, make note of the file path. 
 
 <img width="618" height="333" alt="image" src="https://github.com/user-attachments/assets/00b976de-907e-4557-a946-314f77fa1c93" />
 
+*In permission click customize permissions then go to the share tab at the top and click add
 
 <img width="531" height="496" alt="image" src="https://github.com/user-attachments/assets/acc72f97-baf1-4dac-9443-0b49f7dc36bb" />
 
+* Click select principle at the top and add the Sales-Users group and apply
+
 <img width="609" height="237" alt="image" src="https://github.com/user-attachments/assets/f0e7c3fe-7b6c-424f-a086-ee5a4303f2b1" />
+
+* Then click on the "Everyone access to the Share" and click Remove 
 
 <img width="619" height="426" alt="image" src="https://github.com/user-attachments/assets/6a1ea460-1364-4a77-a36e-b28ae075af4c" />
 
-*click apply
-
-* alice and bob password is P@ssw0rd!
+* Click Apply
 
 # Deliverable 5:
 * On AD02 type gpmc.msc next to windows logo to open Group Policy Management Console
