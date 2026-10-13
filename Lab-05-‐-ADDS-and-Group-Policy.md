@@ -31,7 +31,7 @@ To prepare for the practical exam, I have been making extensive step-by-step gui
 
 <img width="462" height="396" alt="image" src="https://github.com/user-attachments/assets/4d320cbe-8003-4736-9baf-974b4979f9a5" />
 
-#Step 2: Group Policy - User
+# Step 2: Group Policy - User
 * On server manager in the top right, tools --> Group Policy Managment
 * Create a GPO called sys255-desktop like so, then double click it 
 
