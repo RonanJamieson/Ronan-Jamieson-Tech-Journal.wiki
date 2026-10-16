@@ -62,5 +62,19 @@ set the IP to 10.0.5.10/24, the gateway to 10.0.5.2, and the DNS to 10.0.5.6.
 <img width="392" height="141" alt="image" src="https://github.com/user-attachments/assets/25fbe121-f3df-40a6-965a-668ea458864a" />
 
 # Step 3 - PHP: 
+* run "yum install -y php"
+* restart httpd with "systemctl restart httpd"
+* run "sudo nano /var/www/html/index.php"
+* Type in what appears below:
+
+<img width="406" height="145" alt="image" src="https://github.com/user-attachments/assets/9e028bdf-8dd4-4fae-996b-ee3735fbdd35" />
+
+* access it from either ad02 or wks02 to see if it worked (url: web01-ronan.ronan.local/index.php)
+
+# Step 4 - Linux Domain Join:
+* Run "sudo dnf install realmd samba samba-common oddjob oddjob-mkhomedir sssd" and select Y
+* Make sure the time zone of Linux and Windows is the same by running timedatectl on Linux and comparing it to the time in the bottom right of Windows
+* **VERY IMPORTANT: I CHANGED MY ADM ACCOUNT FROM ronan jamieson-adm to ronan.jamieson-adm BECAUSE THE SPACE CAUSED ISSUES**
+* Run "sudo realm join --user=ronan.jamieson-adm@ronan.local ronan.local
 
 
