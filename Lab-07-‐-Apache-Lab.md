@@ -75,6 +75,12 @@ set the IP to 10.0.5.10/24, the gateway to 10.0.5.2, and the DNS to 10.0.5.6.
 * Run "sudo dnf install realmd samba samba-common oddjob oddjob-mkhomedir sssd" and select Y
 * Make sure the time zone of Linux and Windows is the same by running timedatectl on Linux and comparing it to the time in the bottom right of Windows
 * **VERY IMPORTANT: I CHANGED MY ADM ACCOUNT FROM ronan jamieson-adm to ronan.jamieson-adm BECAUSE THE SPACE CAUSED ISSUES**
-* Run "sudo realm join --user=ronan.jamieson-adm@ronan.local ronan.local
+* Run "sudo realm join --user=ronan.jamieson-adm@RONAN.LOCAL RONAN.LOCAL"
+* Run realm list after to confirm it worked; it should look as follows 
+
+<img width="519" height="249" alt="image" src="https://github.com/user-attachments/assets/b0e2f04f-e544-4697-88a3-503263cab42f" />
+
+* 
+
 
 
