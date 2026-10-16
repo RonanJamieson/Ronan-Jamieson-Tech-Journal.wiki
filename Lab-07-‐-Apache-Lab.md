@@ -47,5 +47,20 @@ set the IP to 10.0.5.10/24, the gateway to 10.0.5.2, and the DNS to 10.0.5.6.
 
 <img width="338" height="212" alt="image" src="https://github.com/user-attachments/assets/cabacd5b-7a71-4d38-af65-47febf6b134a" />
 
+* Next run "systemctl start httpd"
+* You should now be able to access web01-ronan from wks02 
+
+<img width="848" height="487" alt="image" src="https://github.com/user-attachments/assets/2d944338-8a91-4354-b6d5-7e3b9e67fb9d" />
+
+* Remove the welcome.conf file by running "nano /etc/httpd/conf.d/welcome.conf" and commenting out every line by adding a # to the left, then press ctrl x and select Y to save. These instructions can be found by running "cat /etc/httpd/conf.d/welcome.conf" as seen below
+
+<img width="536" height="294" alt="image" src="https://github.com/user-attachments/assets/7aa335ea-84e9-481f-acf8-1f34edf4d05f" />
+
+* Now add a new file by running "sudo nano /var/www/html/FILE_NAME.html" with FILE_NAME being "index"
+* This should mean the welcome screen has been replaced with the custom one just created, and web01 looks like so:
+
+<img width="392" height="141" alt="image" src="https://github.com/user-attachments/assets/25fbe121-f3df-40a6-965a-668ea458864a" />
+
+# Step 3 - PHP: 
 
 
