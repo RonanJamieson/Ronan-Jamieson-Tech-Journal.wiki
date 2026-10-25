@@ -8,7 +8,7 @@
 
 <img width="740" height="246" alt="image" src="https://github.com/user-attachments/assets/4e808f0c-f63d-4b63-8e49-c2a63bb52d95" />
 
-* The [[PATH environment variable |  ]]is very important as it tells your Bash interpreter which directories to scan for applications that match you command, to determine the path run "echo $PATH" Also keep these results in mind
+* The [[PATH environment variable | https://linuxconfig.org/linux-path-environment-variable]]is very important as it tells your Bash interpreter which directories to scan for applications that match you command, to determine the path run "echo $PATH" Also keep these results in mind
 
 <img width="620" height="55" alt="image" src="https://github.com/user-attachments/assets/9c0110ef-ad20-474c-88af-4da93b91672e" />
 
