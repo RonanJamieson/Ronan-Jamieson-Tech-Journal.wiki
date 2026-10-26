@@ -16,6 +16,34 @@
 * go back to the named user with exit and then check the PATH again with "$PATH" it will be different than when you're root
 * You can make it so that all users have the same path by editing a file in /etc [[(more information | https://www.gnu.org/software/bash/manual/html_node/Bash-Startup-Files.html]])
 * You can change the path for specific users by modifying the .bash_profile and .bashrc files, which are user-specific 
+* Go back to normal user with exit and check the path with echo $PATH
 
-# 
+<img width="751" height="99" alt="image" src="https://github.com/user-attachments/assets/599b0f88-c074-41d2-b707-4e1be0515180" />
+
+# Start Scripting:
+* run "nano info.sh" to create and edit a script called info
+* Replicate the following for info.sh:
+
+<img width="486" height="207" alt="image" src="https://github.com/user-attachments/assets/aa24a8a0-ecc0-4a0f-86e9-e884947bcaf8" />
+
+* ctrl x, then Y to save; next, run the script by running "bash info.sh"
+* while you can pass the script as a file parameter with "bash info.sh" it is more common to change its file permission to an executable which makes it prepended with ./ To do so run "chmod +x FILENAME" in this case "chmod +x info.sh"
+
+<img width="636" height="328" alt="image" src="https://github.com/user-attachments/assets/7a0f85bb-db13-4e92-ab03-f78e2cde47da" />
+
+* Now run info.sh as an executable by running "./info.sh"
+
+* create the script groups with "nano groups.sh" and copy below
+
+<img width="636" height="328" alt="image" src="https://github.com/user-attachments/assets/f34b3cac-d25c-45e6-8525-d66229c3a3ed" />
+
+* Then "chmod +x groups.sh"
+* Create a new script passwords with "nano passwords.sh" then copy and chmod +x passwords.sh" after
+
+<img width="934" height="218" alt="image" src="https://github.com/user-attachments/assets/4b972569-a6bf-49da-b4ed-1a94098f0ba7" />
+
+# Brace expansion:
+* Install the tree package using "sudo yum install tree -y"
+* Run "mkdir -p bashstuff/{dira,dirb,dirc}/sub1/sub2" followed by "tree bashstuff/"
+* should look as follows
 
