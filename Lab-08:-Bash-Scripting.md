@@ -45,5 +45,14 @@
 # Brace expansion:
 * Install the tree package using "sudo yum install tree -y"
 * Run "mkdir -p bashstuff/{dira,dirb,dirc}/sub1/sub2" followed by "tree bashstuff/"
-* should look as follows
+* should look as follows: 
+
+<img width="614" height="254" alt="image" src="https://github.com/user-attachments/assets/a3fc4fad-f46c-4f26-becc-cc2290bf0b77" />
+
+* create a loop script with "nano loop.sh" and copy the following:
+
+<img width="656" height="170" alt="image" src="https://github.com/user-attachments/assets/d1bb551d-c345-49a5-aa8f-11094d6e4b01" />
+
+* 
+
 
