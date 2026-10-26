@@ -53,6 +53,17 @@
 
 <img width="656" height="170" alt="image" src="https://github.com/user-attachments/assets/d1bb551d-c345-49a5-aa8f-11094d6e4b01" />
 
-* 
+* Copy the loop script to a new file called "pingSweeper.sh" with "cp loop.sh pingSweeper.sh"
+* Edit pingSweeper with nano
+* Copy what is below to meet deliverable 3:
 
+<img width="210" height="171" alt="image" src="https://github.com/user-attachments/assets/9b8f19c4-3829-45cb-9def-1f5de6053e09" />
 
+* nano nslu.sh - make nslookup script
+
+<img width="374" height="183" alt="image" src="https://github.com/user-attachments/assets/91fcf8a2-95c9-4a06-9f47-d41880f48114" />
+
+* Make pingSweeper script ask for input
+* $1 and $2 act as parameters that the script must be ran with and they set the bounds of the range for pinging
+
+<img width="553" height="213" alt="image" src="https://github.com/user-attachments/assets/d0cfc2b6-1390-4c74-b6cc-990ac652d502" />
