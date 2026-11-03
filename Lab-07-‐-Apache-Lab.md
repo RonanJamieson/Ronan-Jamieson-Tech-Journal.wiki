@@ -35,7 +35,7 @@ set the IP to 10.0.5.10/24, the gateway to 10.0.5.2, and the DNS to 10.0.5.6.
 
 # Step 2 - Running apache:
 * run "sudo dnf update -y" to make sure your system is up to date (CAN BE SKIPPED)
-* next run "sudo dnf install httpd -y" to install the httpd daemon 
+* Run: "sudo dnf install httpd -y" to install the httpd daemon 
 * Add HTTP and HTTPS services to your firewall with the following commands
 * sudo firewall-cmd --permanent --add-service=http
 * sudo firewall-cmd --permanent --add-service=https
