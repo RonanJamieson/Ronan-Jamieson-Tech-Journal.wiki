@@ -44,7 +44,7 @@ Set-ExecutionPolicy RemoteSigned -Scope LocalMachine
 
 <img width="520" height="488" alt="image" src="https://github.com/user-attachments/assets/b19958a5-ab4d-4276-829b-b3db31d34a33" />
 
-#Parameters:
+# Parameters:
 * In the scripting directory, still, run: notepad .\params.ps1 and copy the code below
 
 <img width="369" height="180" alt="image" src="https://github.com/user-attachments/assets/c98d1b20-386c-4c7b-823f-b27b1387b12d" />
