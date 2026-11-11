@@ -71,3 +71,12 @@
 * This password is in a base64-encoded file, so we will run: base64 -d data.txt
 * The -d specifies decoding the file
 * password: pYfOY6HwUsDj5rL9UvyhU7MCmv8vN5Ro
+
+# Level 11:
+* run: cat data.txt | tr 'A-Za-z' 'N-ZA-Mn-za-m'
+* cat reads the file and pipes it into tr 'A-Za-z' 'N-ZA-Mn-za-m' to undo the original rotation
+* tr (translate) followed by 'A-Za-z' 'N-ZA-Mn-za-m' tells the computer to take the uppercase and lowercase alphabet and rotate it 13 positions
+* password: GROozWPO8QyN0mGrjUkID0WCYkZiQxrN
+
+# Level 12: 
+
