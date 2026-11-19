@@ -167,7 +167,7 @@
 # Level 20: 
 * Run "ls -l" to see the executable "suconnect" which connects to a user-specified port and reads a line of text at that port. If the line of text is the current password, then it provides the next password
 * So we need to put the current password on a port, which can be done with netcat
-* Run: "echo 4pIjcunZ0fK2vmp3IwfG8Vf7VhxD6pOA | netcap -l -p 1234 &" (the -l flag indicates to set up a listener and the -p flag specifies the port to set it up on, lastly the & tells the computer to run it in the background)
+* Run: "echo 4pIjcunZ0fK2vmp3IwfG8Vf7VhxD6pOA | netcat -l -p 1234 &" (the -l flag indicates to set up a listener and the -p flag specifies the port to set it up on, lastly the & tells the computer to run it in the background)
 * Run: ./suconnect KpsOfPkcP7i1FlIExk2QEjyt6dw8dxZI
 * Password: bW9kBv5WC3P4yoDyf12LSdGuNz5ka6hY
 
